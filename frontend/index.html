@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#2b2bff" />
+    <meta name="description" content="Download aja video TikTok tanpa watermark. Tempel link, klik, kelar. Gratis dan tanpa daftar." />
+    <title>Download Aja - Video TikTok tanpa watermark</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27><text y=%27.9em%27 font-size=%2790%27>⬇️</text></svg>" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <header class="top">
+      <a class="logo" href="/" aria-label="Download Aja">
+        <span class="logo-mark" aria-hidden="true">⬇</span>
+        <span>download aja</span>
+      </a>
+      <span class="badge">gratis, tanpa daftar</span>
+    </header>
+
+    <main>
+      <section class="hero">
+        <h1>Tempel link,<br />videonya langsung kebawa pulang.</h1>
+        <p class="sub">Download video TikTok tanpa watermark. Bisa HD, bisa ambil musiknya juga.</p>
+
+        <div class="paste" id="paste">
+          <label class="sr-only" for="url">Link video TikTok</label>
+          <input id="url" type="url" inputmode="url" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Tempel link TikTok di sini" />
+          <button type="button" class="btn btn-ghost" id="btn-paste">Tempel</button>
+          <button type="button" class="btn btn-go" id="btn-go">Gaskeun</button>
+        </div>
+        <p class="hint" id="hint">Contoh: https://vt.tiktok.com/ZS... atau tiktok.com/@user/video/...</p>
+
+        <div id="result" aria-live="polite"></div>
+        <div id="recent" class="recent" hidden></div>
+      </section>
+
+      <section class="steps" aria-labelledby="steps-title">
+        <h2 id="steps-title">Caranya gampang banget</h2>
+        <ol>
+          <li><span class="n">1</span><div><b>Salin link</b><p>Buka TikTok, tekan Bagikan, lalu Salin tautan.</p></div></li>
+          <li><span class="n">2</span><div><b>Tempel di sini</b><p>Tekan tombol Tempel, lalu Gaskeun.</p></div></li>
+          <li><span class="n">3</span><div><b>Simpan videonya</b><p>Pilih tanpa watermark, HD, atau musiknya aja.</p></div></li>
+        </ol>
+      </section>
+
+      <section class="faq">
+        <h2>Biar aman</h2>
+        <p>Pakai buat video milikmu sendiri, atau yang kreatornya sudah kasih izin. Jangan upload ulang karya orang lain tanpa kredit ya.</p>
+      </section>
+    </main>
+
+    <footer>download aja · dibuat dengan Rust dan TypeScript</footer>
+    <div class="toast" id="toast" role="status"></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
